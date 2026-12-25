@@ -37,5 +37,5 @@ I've chosen to blend both. Now, I believe in the stories that I've been told Bec
 Key takeaways: 
 you're piloting a meta space ship, or a suit, however you see it. 
 You're attaching things to it, like software and hardware components - skins, if you have tattoos. 
-Your subconscious drives the main storyline. You decide when the next expansion release is and what the saga goes next. 
+Your subconscious drives the main storyline. You decide when the next expansion release is and where your saga leads next. 
 All that's missing is seeing the pattern in every moment is the next patch of your virtual storyline/
