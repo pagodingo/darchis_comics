@@ -4,11 +4,11 @@ New year means new tries. I'm trying something else. I've been a programmer for 
 
 Hence, the shift in focus- I believe that the only reason I was able to accomplish what I did in tech is because I am a lucid dreamer, which means that I remember my dreams vividly and wake up in them regularly. 
 
-I also see things that come true, or I have dreams when I'm told things that I should not have known if it had not been because a particular dream. Some people associate lucid dreaming with meta cognition,
+I also see things that come true, or I have dreams when I'm told things that I should not have known if it had not been for a particular dream I had before. Some people associate lucid dreaming with meta cognition,
 
 which is when someone is more aware of why they think of certain thoughts or do certain actions. I don't believe that's a gift, it's a scale. We all have the ability to discern what's in front of us. 
 
-Some people go the extra mile or think more thoroughly. I try to do both things whether I'm online or offline. I dropped out of school before earning a college. Before that, I was homeschooled.
+Some people go the extra mile or think more thoroughly. I try to do both things whether I'm online or offline. I dropped out of school before earning a college degree. Before that, I was homeschooled.
 
 Sometimes I take shortcuts, if you want to call it that. I value saving time if it the time can be put back into more experiencing. College presented one sure-route if I followed medicine-- because my mom is a doctor.
 
