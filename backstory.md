@@ -3,8 +3,6 @@
 At some point it dawned on me that I was living the same year in repeat, each year. Only thing that was different were values of static variable names. Good, bad, I started seeing that things were only going to play out a handful of ways for me 
 because not only was I on a script, everybody else was too. That posed a problem for me, because it meant that I had no control over my situation, I'm going to play things out exactly how they were to. OR, so I thought... 
 
-# darchi's comics
-
 (Dec 24, 2026) New year means new tries. I'm trying something else. I've been a programmer for the last few years - although somebody might here the title "Support Engineer" and think "mail chimp" - and you're probably right.
 
 Hence, the shift in focus- I believe that the only reason I was able to accomplish what I did in tech is because I am a lucid dreamer, which means that I remember my dreams vividly and wake up in them regularly. 
@@ -52,3 +50,14 @@ Like I said, maybe farfetched, but I liked the idea enough to run with it. Wheth
 People will make overlapping patterns if you pay close attention to them. Similar types of people will show up in your life if you know where to look. Those who have made mistakes in the past are more prone to making the same mistakes again, unless there's
 been sign of some improvement or change of directory. I'm just paying attention and being smart about what's happening in my own life. I used it at work, I solved problems quicker because I knew how to ask people questions without asking them questions. 
 It's like asking someone to tell you something about them without asking them to tell you about it.
+
+## Unified Lore Theory
+
+We have so many unified theories of everything, but no theory of thought. We have religions, and we have science. But where's the glue that fits those pieces together?
+
+The glue is your intuition, and whatever you decide to believe in. But, belief doesn't come with an instruction manual. We just do or don't. That's a part of life. 
+
+Since discovering the problem of having to shape a world-view of yourself, it's been my mission to find some way of doing that in a progressive way, to avoid walking the plight of many failed men and super villains that media pumped me full of growing up.
+
+TV taught me what a failure looked like since very young. Long hair, scruffy, probably high. It's funny how much that description fits me currently. Not to go _conspiracy_, but I can see how the goal might have been to shape my value system and belief structure. There's no right way to do anything, only ways and results.
+
