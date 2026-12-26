@@ -1,7 +1,10 @@
 # backstory 
 
-At some point it dawned on me that I was living the same year in repeat, each year. Only thing that was different were values of static variable names. Good, bad, I started seeing that things were only going to play out a handful of ways for me 
-because not only was I on a script, everybody else was too. That posed a problem for me, because it meant that I had no control over my situation, I'm going to play things out exactly how they were to. OR, so I thought... 
+At some point it dawned on me that I was living the same year in repeat. 
+
+Only small, subtle variables changed. But for the most part, I could predict when I might see something or not. 
+
+But the reason for why I could isn't what you think, I wasn't reading a script that others couldn't see, I was becoming aware that I had been a subconscious player in the outcome of situations the whole entire time.
 
 (Dec 24, 2026) New year means new tries. I'm trying something else. I've been a programmer for the last few years - although somebody might here the title "Support Engineer" and think "mail chimp" - and you're probably right.
 
