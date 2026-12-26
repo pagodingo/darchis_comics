@@ -61,3 +61,36 @@ Since discovering the problem of having to shape a world-view of yourself, it's 
 
 TV taught me what a failure looked like since very young. Long hair, scruffy, probably high. It's funny how much that description fits me currently. Not to go _conspiracy_, but I can see how the goal might have been to shape my value system and belief structure. There's no right way to do anything, only ways and results.
 
+### But Earth has one problem: production is over-stressed.
+
+We're producing more than we know how to re-utilize, which means, we're ending up with more trash or now famously known as _sloop_ than we can handle. To handle that, the proposed solution continues to be: more slop.
+
+More computers. Faster computers. Temu sales.
+
+Now, it's still a fair world if we're not forced to buy anything, but you already know what I'm about to say- How much RAM does your laptop have? You think it's enough for the job and Google or Facebook as a Data Analyst?
+
+Or how bout just a mail chimp like me. Do you thnk 4GB RAm will cut i t??
+
+Proably nt. 
+
+So what is the game/ -----> Some how avoid that and keep your marbles (world view) 
+
+## Worldview
+
+Sure, we're told to do stuff, but if you believe in something strongly, nobody's forcing you to move your limbs. The real sickening part in all of this is that we're just losing the battle every. single. day. 
+
+When you get up and do the thing you wouldn't do unless you *had* to do it because *X* says *Y*, we think we're winning the battle.
+
+No, dude, that's the loss. Big L. The whole point is that our minds are being broken. We're taking vaccines that you would rather not but "pharma says" - or even worse, your boss.
+
+If you really didn't want to take the vaccine and would just rather **unalive** in that moment, you totally could. But you didn't because you broke. Not all the way, just enough, in that way. 
+
+It's a compromise, and we're gonna make more of them as we travel further in this life, but just like how'd you'd leave a comment to yourself underneath or above a line of computer code. 
+
+When you make a contract with somebody, or something else, that goes against, but you're willing to bend in that moment, make sure you leave a mark to come back and collect that technical debt.
+
+Or else, people can start shaping in interesting ways, you'll forget what you're okay with, and you'll start responding to their actions in ways that aren't natural to yourself, but that's because 
+you're under someone else's influence. It happens in tech, and there are companies that focus on tackling those threats. Maybe you should think about life that way. Seems like where we're headed.
+
+
+
