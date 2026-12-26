@@ -13,7 +13,7 @@ YouTube: @darchifencing
 ## Personal Goals
 
 * Win an Olympic Gold Medal In Olympic Mens Epee
-* * I found this out after I started investing more time into lucid dreaming research- there's a movie about a "disgraced" who returns to fencing to fulfill their dream of winning an gold Olympic medal, and uses lucid dreaming to improve their skills through dreams faster. It's all about perspective. Somebody already wrote this one, and I bet with a few tweaks I could probably fit it well.
+* * I found this out after I started investing more time into lucid dreaming research- there's a movie about a "disgraced" who returns to fencing to fulfill their dream of winning an gold Olympic medal, and uses lucid dreaming to improve their skills through dreams faster. It's all about perspective. Somebody already wrote this one, perhaps with a few tweaks of my own I could fit the story well.
 * * Build Peanut And Fruit Tree Farm. Not really lucid focused, but thought I'd share anyway.
  
 ## @thought on:Lucid Dream training 
