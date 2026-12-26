@@ -26,6 +26,6 @@ Where does your heart beat when the story line is that close?
 
 Do you miss? 
 
-I think the more moments like these we can "nest" inside our heads, and the more moments like these we can find, and design, in our much simpler, waking everyday day lives, the better actors we will be at playing our game of life.
+I think the more moments like these we can "nest" inside our heads, and the more moments like these we can find, and design, in our much simpler, waking lives, the better actors we will be at playing our game of life.
 
 ## We lack the masterclasses on word games.
