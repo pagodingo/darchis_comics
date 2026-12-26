@@ -1,1 +1,1 @@
-This is a collection of working theories I have on lucid dreaming and meta cognition 
+This is a collection of working theories I have on lucid dreaming and meta cognition. If you're someone who values creative thinking, you might find this interesting. The idea I'm formulating is we can train our lucidity measurably, and systematically. 
