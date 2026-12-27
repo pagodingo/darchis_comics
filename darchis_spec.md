@@ -1,4 +1,4 @@
-# darchi's specification
+# darchi's comics:specification
 
 The most important thing to remember is that we're navigating a sea of expectations, and we can improve our odds of dodging mistakes by arming ourselves with more awareness of what expectations are available to us at any given situation.
 
